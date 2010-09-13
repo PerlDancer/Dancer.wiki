@@ -21,4 +21,4 @@ h2. Tools
 
 h2. Events
 
-* "QA": 10/08/14
+* "QA & hackaton": [[10/08/14]]
