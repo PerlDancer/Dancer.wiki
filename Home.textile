@@ -1,6 +1,4 @@
-Follow "my updates":http://twitter.com/sukria on Twitter to get informed about Dancer's updates.
-
-See also the "Dancer website":http://dancer.sukria.net/
+"Dancer website":http://perldancer.org/
 
 For a quick-start introduction to working with Dancer, see the "Dancer::Cookbook":http://search.cpan.org/dist/Dancer/lib/Dancer/Cookbook.pod
 
@@ -9,3 +7,9 @@ h2. repository layout
 * master : for CPAN release
 * devel: new features
 * all others are long term development
+
+h2. Authors
+
+* "Alexis Sukrieh":http://sukria.net
+* "Franck Cuny":http://lumberjaph.net/blog/
+* "Sawyer X":http://blogs.perl.org/users/sawyer_x/
