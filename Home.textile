@@ -1,1 +1,3 @@
-Welcome to the Dancer wiki!
+The first release of Dancer is available on CPAN
+
+Tests and bug reports are welcome "http://search.cpan.org/~sukria/Dancer-0_0.99/lib/Dancer.pm":http://search.cpan.org/~sukria/Dancer-0_0.99/lib/Dancer.pm
