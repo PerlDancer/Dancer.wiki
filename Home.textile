@@ -10,7 +10,7 @@ h2. repository layout
 
 h2. Authors
 
-* "Alexis Sukrieh":http://sukria.net
+* "Alexis Sukrieh":http://sukria.net/
 * "Sawyer X":http://blogs.perl.org/users/sawyer_x/
 * "Franck Cuny":http://lumberjaph.net/blog/
-* "David Precious":http://twitter.com/bigpresh/perl
+* "David Precious":http://twitter.com/bigpresh/
