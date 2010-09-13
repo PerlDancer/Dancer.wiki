@@ -1,0 +1,14 @@
+Dancer.pm
+  - list methods available 
+
+Dancer::Deployment
+  - deploying dancer application
+
+Dancer::Tutorial
+  - how to do things in Dancer:
+     * write REST application
+     * use sessions
+     * ...
+
+Dancer::Introduction
+  - what is currently in Dancer.pm
