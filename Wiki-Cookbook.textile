@@ -64,3 +64,19 @@ As you can see, it creates a directory named after the name of the app, along wi
 
 <h3>Declaring routes</h3>
 ...
+
+<h3>Sessions</h3>
+
+I just realized that to keep state you don't necessarily need session. In case you want to keep some variable in memory you could, of course, simply use a class variable. Might help webapp beginners like me to put it in the cookbook. Looks like this and of course, it works elsewhere (i.e. outside of before) just as well.
+
+<pre>our $memory_cache;
+
+before sub { 
+  if ($memory_cache) {
+    debug "cache exists";
+} else {
+    debug "cache does NOT yet exist;about to load"; 
+    $memory_cache = 'blablabla';
+    #that's how you would write it to a session
+    #session cache => $memory_cache;
+} </pre>
