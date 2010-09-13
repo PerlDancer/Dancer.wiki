@@ -1,0 +1,10 @@
+QA & hackaton
+
+*when*: August 14
+*where*: #dancer on irc.perl.org
+*what*: 
+
+ * reach 1k tests
+ * bug reporting
+ * update documentation (improve by updating parts in cookbook and deployment)
+ * work on the new 1.2 branch 
