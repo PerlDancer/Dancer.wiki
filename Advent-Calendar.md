@@ -27,3 +27,11 @@ Suggestions for articles
 * Deploying Dancer
 
 * Replacing old CGI code with Dancer
+
+* The concept of engines in Dancer's core (followed the 3 next items)
+
+* Writing a new logger backend 
+
+* Writing a new session backend 
+
+* Writing a new serializer backend 
