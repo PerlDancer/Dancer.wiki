@@ -15,3 +15,15 @@ Suggestions for articles
 * load_app
 
 * using dancer with middlewares
+
+* Writing a Dancer plugin (need to think of one)
+
+* How to contribute to Dancer core (covered in Franck's lastest blog post)
+
+* Why routes? How does route-based web works and why is it more fun?
+
+* Using the before (KiokuDB context)
+
+* Deploying Dancer
+
+* Replacing old CGI code with Dancer
