@@ -16,7 +16,7 @@ Suggestions for articles
 
 * using dancer with middlewares
 
-* Writing a Dancer plugin (need to think of one)
+* Writing a Dancer plugin (need to think of one) (what about a Dancer::Plugin::MobilePhone that detects if the user agent is a mobile phone and sets some templates variables, or change the base url to m.domain...)
 
 * How to contribute to Dancer core (covered in Franck's lastest blog post)
 
