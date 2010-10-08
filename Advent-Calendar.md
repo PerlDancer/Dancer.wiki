@@ -10,7 +10,7 @@ Suggestions for articles
 
 5. Common practiced with Dancer apps (move to template_toolkit or your favorite template system, etc.)
 
-6. ReST webservices
+6. ReST webservices with (Dancer::Plugin::REST and Serializers)
 
 7. load_app
 
