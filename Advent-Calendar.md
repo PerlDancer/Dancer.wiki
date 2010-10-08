@@ -10,7 +10,7 @@ Suggestions for articles
 
 5. Common practiced with Dancer apps (move to template_toolkit or your favorite template system, etc.)
 
-6. ReST webservices (with Dancer::Plugin::REST and Serializers)
+6. ReST webservices (with Dancer::Plugin::REST and Serializers). API
 
 7. load_app
 
@@ -35,3 +35,5 @@ Suggestions for articles
 17. Writing a new session backend 
 
 18. Writing a new serializer backend 
+
+19. Profiling/Debugging/Performance-testing Dancer applications. Writing Dancer specific tests.
