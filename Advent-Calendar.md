@@ -1,37 +1,37 @@
 Suggestions for articles
 
-* Dancer::Plugin::SiteMap
+1. Dancer::Plugin::SiteMap
 
-* Dancer::Plugin::Database
+2. Dancer::Plugin::Database
 
-* Dancer::Plugin::Authorize
+3. Dancer::Plugin::Authorize
 
-* How to work with sessions (kappa@{github,cpan})
+4. Numbered list item How to work with sessions (kappa@{github,cpan})
 
-* Common practiced with Dancer apps (move to template_toolkit or your favorite template system, etc.)
+5. Common practiced with Dancer apps (move to template_toolkit or your favorite template system, etc.)
 
-* ReST webservices
+6. ReST webservices
 
-* load_app
+7. load_app
 
-* using dancer with middlewares
+8. using dancer with middlewares
 
-* Writing a Dancer plugin (need to think of one) (what about a Dancer::Plugin::MobilePhone that detects if the user agent is a mobile phone and sets some templates variables, or change the base url to m.domain...)
+9. Writing a Dancer plugin (need to think of one) (what about a Dancer::Plugin::MobilePhone that detects if the user agent is a mobile phone and sets some templates variables, or change the base url to m.domain...)
 
-* How to contribute to Dancer core (covered in Franck's lastest blog post)
+10. How to contribute to Dancer core (covered in Franck's lastest blog post)
 
-* Why routes? How does route-based web works and why is it more fun?
+11. Why routes? How does route-based web works and why is it more fun?
 
-* Using the before (KiokuDB context)
+12. Using the before (KiokuDB context)
 
-* Deploying Dancer
+13. Deploying Dancer
 
-* Replacing old CGI code with Dancer
+14. Replacing old CGI code with Dancer
 
-* The concept of engines in Dancer's core (followed the 3 next items)
+15. The concept of engines in Dancer's core (followed the 3 next items)
 
-* Writing a new logger backend 
+16. Writing a new logger backend 
 
-* Writing a new session backend 
+17. Writing a new session backend 
 
-* Writing a new serializer backend 
+18. Writing a new serializer backend 
