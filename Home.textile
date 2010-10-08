@@ -23,5 +23,5 @@ h2. Tools
 h2. Events
 
 * "QA & hackaton": [[10/08/14]]
-* "QA & hackaton":[[10/10/10]]
-* "Advent calendar":[[adventcalendar]]
+* "QA & hackaton": [[10/10/10]]
+* "Advent calendar": [[adventcalendar]]
