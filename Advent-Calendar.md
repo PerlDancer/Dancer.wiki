@@ -39,3 +39,5 @@ Suggestions for articles
 19. Profiling/Debugging/Performance-testing Dancer applications.
 
 20. Writing Dancer specific tests.
+
+21. Dancer::Plugin::DBIC
