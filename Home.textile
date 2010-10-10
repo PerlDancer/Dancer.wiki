@@ -15,6 +15,11 @@ h2. Authors
 * "Franck Cuny":http://lumberjaph.net/blog/
 * "David Precious":http://twitter.com/bigpresh/
 
+h2. Roadmaps
+
+* Dancer 1.2: [[roadmap-1.2]]
+* Dancer 1.4: [[roadmap-1.4]]
+
 h2. Tools
 
 * "pastebin":http://paste.perldancer.org/
