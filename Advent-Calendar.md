@@ -6,7 +6,7 @@ Suggestions for articles
 
 3. Dancer::Plugin::Authorize
 
-4. Numbered list item How to work with sessions (kappa@{github,cpan})
+4. How to work with sessions in cookies (Dancer::Session::Cookie, kappa@{github,cpan})
 
 5. Common practiced with Dancer apps (move to template_toolkit or your favorite template system, etc.)
 
