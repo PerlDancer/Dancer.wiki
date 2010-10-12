@@ -1,7 +1,6 @@
-
 1. Plack deployment tests and docs
 
-For each of these Plack handlers, we want a documenation that works out of the box. 
+For each of these Plack handlers, we want a documentation that works out of the box. 
 
     * mod_perl (use lib issues sometimes)
     * FastCGI (looks like the dispatch.fcgi script starts a standalone server)
