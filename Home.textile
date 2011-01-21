@@ -1,8 +1,8 @@
-"Dancer website":http://perldancer.org/
+"Dancer website":http://perldancer.org/ - The easiest way to write a webapp with Perl!
 
 For a quick-start introduction to working with Dancer, see the "Dancer::Cookbook":http://search.cpan.org/dist/Dancer/lib/Dancer/Cookbook.pod
 
-h2. repository layout
+h2. Repository Layout
 
 * master : for CPAN release
 * devel: new features
