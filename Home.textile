@@ -4,7 +4,7 @@ For a quick-start introduction to working with Dancer, see the "Dancer::Cookbook
 
 h2. Repository Layout
 
-* master : for CPAN release
+* master: for CPAN release
 * devel: new features
 * all others are long term development
 
@@ -27,6 +27,6 @@ h2. Tools
 
 h2. Events
 
-* "QA & hackaton": [[10/08/14]]
-* "QA & hackaton": [[10/10/10]]
 * "Advent calendar": [[advent-calendar]]
+* "QA & hackaton": [[10/10/10]]
+* "QA & hackaton": [[10/08/14]]
