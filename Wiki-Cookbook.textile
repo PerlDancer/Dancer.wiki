@@ -6,7 +6,7 @@ The official cookbook is more concise. This wiki version can be more verbose. Th
 <h3>Installation</h3>
 Usually you will install Dancer froCPAN. For example like this:
 
-<pre>perl -MCPAN -e 'install Dancer'</pre>
+<pre>perl -MPAN -e 'install Dancer'</pre>
 
 Of course, you can use your favorite CPAN clients. Installing Dancer is relly easy. It does not have many dependencies. See the reame file that comes with Dancer for current info on dependencies. 
 
