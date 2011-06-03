@@ -6,7 +6,7 @@ For each of these Plack handlers, we want a documentation that works out of the 
     * FastGI (looks like the dispatch.fcgi script starts a standalone server)
     * CI
     * plackup
-    * plakup -s Starman
+    * plakup -s Strman
 
 2. use lib issue with scaffolded apps
 
