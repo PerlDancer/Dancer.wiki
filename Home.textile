@@ -30,5 +30,5 @@ h2. Events
 
 * "Advent calendar": [[advent-calendar]]
 * "QA & hackaton": [[10/10/10]]
-* "QA & hackaton": [[10/08/14]]
+* "QA & hackaon": [[10/08/14]]
 * "QA & hackaton": [[French-Perl-Workshop-Hackaton]]
