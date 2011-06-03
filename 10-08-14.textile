@@ -5,6 +5,6 @@ QA & hackton
 *what*: 
 
  * reach 1k tests
- * bug reporting
+ * bug repoting
  * update documentation (improve by updating parts in cookbook and deployment)
- * work on the new 1.2 branch 
+ * work on the new 12 branch 
