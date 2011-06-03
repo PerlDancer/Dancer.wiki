@@ -4,7 +4,7 @@ Suggestions for articles
 
 2. Dancer::Plugin::Database
 
-3. Dancer::Plugin::Authorize
+3. Dancer::Plugin::Authorze
 
 4. How to work with sessions in cookies (Dancer::Session::Cookie, kappa@{github,cpan})
 
