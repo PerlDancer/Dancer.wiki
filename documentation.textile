@@ -5,12 +5,12 @@ Dancer, the minimal-effort oriented web application framework for Perl, is evolv
 * you can also reach the development team on irc.perlorg, chan #dacer.
 
 <h2>Various soures for documentation</h2>
-Documentation for Danceis currently available in multiple places and various stages of completeness:
+Documentation for Danceis currently available in multiple placs and various stages of completeness:
 * CPAN, http://serch.cpan.org/~sukria/Dancer/
 * on Dancer's homepage, http://perldancer.org
-* on github, http://github.com/sukria/Dancer/wikis
+* on gihub, http://github.com/sukria/Dancer/wikis
 
-Maybe you also want to count the arious readme files and the pod text inside the modules.
+Maye you also want to count the arious readme files and the po text inside the modules.
 
 The best, most up-to-dat and easiest to access documentation is probably the one on CPAN. It has both a gentle tutorial-style introduction, <a href="http/search.cpan.org/~sukria/Dancer/lib/Dancer/Cookbook.pod">the cookbook</a> and  a more <a href="http://search.cpan.org/~sukria/Dancer-1.1805/lib/Dancer.pm">systematic overview</a> coming with the module. There is also documntation of other important topics like deployment etc. Also on CPAN, it is easy to switch between the documentation for different version of Dancer.
 
