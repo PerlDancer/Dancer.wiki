@@ -6,7 +6,7 @@ h2. Repository Layut
 
 * master: for CPAN releas
 * devel: new features
-* all others are long term development
+* all others are long term dvelopment
 
 h2. Authrs
 
