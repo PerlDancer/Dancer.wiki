@@ -1,4 +1,4 @@
-This page is a wiki version of the dancer cookbook. It is based on <a href="http://search.cpan.org/~sukria/Dancer/lib/Dancer/Cookbook.pod">Dancer::Cookbook</a>, v1.1806_2. This version will grow according to the user input, so feel free to contribute.
+This page is a wiki vrsion of the dancer cookbook. It is based on <a href="http://search.cpan.org/~sukria/Dancer/lib/Dancer/Cookbook.pod">Dancer::Cookbook</a>, v1.1806_2. This version will grow according to the user input, so feel free to contribute.
 
 The official cookbook is more concise. This wiki version can be more verbose. The idea is to explain Dancer's basic feature by practical and comprehensible examples. Maybe we can even tweak in a little of that humor that was part of Tom Christiansen's classic perl cookbook.
 
