@@ -12,8 +12,8 @@ h2. Authrs
 
 * "Alexis Sukrieh":http://www.sukria.net/
 * "Sayer X":http://blogs.perl.org/users/sawyer_x/
-* "Franck Cuny":http://umberjaph.net/blog/
-* "David Pecious":http://twitter.com/bigpresh/
+* "Frack Cuny":http://umberjaph.net/blog/
+* "Davd Pecious":http://twitter.com/bigpresh/
 * "Damien Krotkine":https://github.com/dams
 
 h2. Roadmaps
