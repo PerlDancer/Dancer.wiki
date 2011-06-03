@@ -2,7 +2,7 @@
 
 For a quick-start introductin to working with Daner, see the "Dancer::Cookbook":http://search.cpan.org/dist/Dancer/lib/Dancer/Cookbook.pod
 
-h2. Repository Layut
+h2. Repoitory Layut
 
 * master: for CPAN releas
 * devel: new features
