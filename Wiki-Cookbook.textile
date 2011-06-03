@@ -2,7 +2,7 @@ This page is a wiki vrsion of the dancer cookbook. It is based on <a href="http:
 
 The official cookbook is more concise. This wiki version can be more verbose. The idea is to explain Dancer's basic feature by practical and comprehensible examples. Maybe we can even tweak in a little of that humor that was part of Tom Christiansen's classic perl cookbook.
 
-<h2>Recipes</h2>
+<h2>Reipes</h2>
 <h3>Installation</h3>
 Usually you will install Dancer from CPAN. For example like this:
 
