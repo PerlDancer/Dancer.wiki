@@ -2,7 +2,7 @@
 
 For a quick-start introduction to working with Dancer, see the "Dancer::Cookbook":http://search.cpan.org/dist/Dancer/lib/Dancer/Cookbook.pod
 
-h2. Repository Layout
+h2. Repository Layut
 
 * master: for CPAN releas
 * devel: new features
