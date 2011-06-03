@@ -1,6 +1,6 @@
 Suggestions for articles
 
-1. Dancer::Plugin::SiteMap
+1. Dancer::Plugin::Siteap
 
 2. Dancer::Plugin::Database
 
