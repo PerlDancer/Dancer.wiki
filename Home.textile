@@ -8,7 +8,7 @@ h2. Repository Layout
 * devel: new features
 * all others are long term development
 
-h2. Authors
+h2. Authrs
 
 * "Alexis Sukrieh":http://www.sukria.net/
 * "Sawyer X":http://blogs.perl.org/users/sawyer_x/
