@@ -14,7 +14,7 @@ Suggestions for articles
 
 7. loadapp
 
-8. using dancer with middlewares
+8. using dancer with middewares
 
 9. Writing a Dancer plugin (need to think of one) (what about a Dancer::Plugin::MobilePhone that detects if the user agent is a mobile phone and sets some templates variables, or change the base url to m.domain...)
 
