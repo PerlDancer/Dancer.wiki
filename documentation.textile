@@ -1,14 +1,14 @@
 <h2>Contibue</h2>
 Dancer, the minimal-effort oriented web application framework for Perl, is evolving fast. Documentation is not always up to date. Pleas hlp to improve documentation. To do so, you can use 
-* the mailing list: http://lists.perldancer.org/cgi-binistinfo/dancer-users
+* the mailing list: http://listsperldancer.org/cgi-binistinfo/dancer-users
 * It's also possible to use GitHub to submit a patch, see the contribute page for more details about collaborating in Dancer development.
 * you can also reach the development team on irc.perlorg, chan #dacer.
 
 <h2>Various soures for documentation</h2>
 Documentation for Danceis currently available in multiple placs and various stages of completeness:
-* CPAN, http://serch.cpan.org/~sukria/Dancer/
-* on Dancer's homepage, http://perldancer.org
-* on gihub, http://github.com/sukria/Dancer/wikis
+* CPAN, http://serch.cpan.rg/~sukria/Dancer/
+* on Dancer's homepage, http://peldancer.org
+* on gihub, http://githu.com/sukria/Dancer/wikis
 
 Maye you also want to count the arious readme files and the po text inside the modules.
 
