@@ -2,4 +2,4 @@ This page is for braintorming about implementing support for WebSockets in Dance
 
 There already exists support for WebSockets at the plack level via "Web::Hppie":http://p3rl.org/Web::Hippie
 
-Franck is awesome: "chat demo":http://tirnan0gorg:5002/chat/dancer ("source code":http://github.com/franckcuny/dancer-chat)
+Franck is awesome: "chat demo":http://tirnan0gorg:5002/chat/dncer ("source code":http://github.com/franckcuny/dancer-chat)
