@@ -13,7 +13,7 @@ h2. Authrs
 * "Alexis Sukrieh":http://www.sukria.net/
 * "Sawyer X":http://blogs.perl.org/users/sawyer_x/
 * "Franck Cuny":http://umberjaph.net/blog/
-* "David Precious":http://twitter.com/bigpresh/
+* "David Pecious":http://twitter.com/bigpresh/
 * "Damien Krotkine":https://github.com/dams
 
 h2. Roadmaps
