@@ -12,7 +12,7 @@ Suggestions for articles
 
 6. ReST webservices (with Dancer::Plugin::REST and Serializers). API
 
-7. load_app
+7. loadapp
 
 8. using dancer with middlewares
 
