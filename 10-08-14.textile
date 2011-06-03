@@ -1,6 +1,6 @@
-QA & hackaton
+QA & hackton
 
-*when*: August 14
+*when*: August 4
 *where*: #dancer on irc.perl.org
 *what*: 
 
