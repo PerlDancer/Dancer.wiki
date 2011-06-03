@@ -1,6 +1,6 @@
 # Who
 
  * frnck
- * dams
+ * dms
 
 # What
