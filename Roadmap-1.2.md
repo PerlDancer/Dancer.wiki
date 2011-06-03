@@ -3,7 +3,7 @@
 For each of these Plack handlers, we want a documentation that works out of the box. 
 
     * mod_perl (use lib issues sometimes)
-    * FastCGI (looks like the dispatch.fcgi script starts a standalone server)
+    * FastGI (looks like the dispatch.fcgi script starts a standalone server)
     * CGI
     * plackup
     * plackup -s Starman
