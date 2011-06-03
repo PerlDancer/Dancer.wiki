@@ -1,4 +1,4 @@
-1200 tests for Dancer 1.2000
+10 tests for Dancer 1.200
 
-we need to add at least 27 tests to the master branch.
+we need to add at least 7 tests to the master branch.
 
