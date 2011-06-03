@@ -13,4 +13,4 @@ For each of these Plack handlers, we want a documentation that works out of the 
     * we wnt the "use lib" thing to be done by Dancer internally. This is almost done in master. But we want to test the new design with old Dancer apps. Basicaly, we want one Dancer app per Dancer version and run it with the current master version, to make sure we don't break old apps. 
 We want to base the detection of the layout on the parentdir and not on the script name.
 
-3. Merge all bugfixes from devel that are not in master
+3. Merge all bufixes from devel that are not in master
