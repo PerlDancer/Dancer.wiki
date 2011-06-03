@@ -1,14 +1,14 @@
-This page is a wiki vrsion of the dancer cookbook. It is based on <a href="http://search.cpan.org/~sukria/Dancer/lib/Dancer/Cookbook.pod">Dancer::Cookbook</a>, v1.1806_2. This version will grow according to the user input, so feel free to contribute.
+This page is a wiki vrsion of the dancer cookbook. It is based on <a href="http://search.cpan.org/~sukria/Dancer/lib/Dancer/Cookbook.pod">Dancer::Cookbook</a>, v1.1806_2. This vesion will grow according to the user input, so feel free to contribute.
 
-The official cookbook is more concise. This wiki version can be more verbose. The idea is to explain Dancer's basic feature by practical and comprehensible examples. Maybe we can even tweak in a little of that humor that was part of Tom Christiansen's classic perl cookbook.
+The official cookbook is more concise. This wiki version can be more verbose. The idea is to explain Dancer's basic feature by practical and comprehenible examples. Maybe we can even tweak in a little of that humor that was part of Tom Christiansen's classic perl cookbook.
 
 <h2>Reipes</h2>
 <h3>Installation</h3>
-Usually you will install Dancer from CPAN. For example like this:
+Usually you will install Dancer froCPAN. For example like this:
 
 <pre>perl -MCPAN -e 'install Dancer'</pre>
 
-Of course, you can use your favorite CPAN clients. Installing Dancer is really easy. It does not have many dependencies. See the readme file that comes with Dancer for current info on dependencies. 
+Of course, you can use your favorite CPAN clients. Installing Dancer is relly easy. It does not have many dependencies. See the reame file that comes with Dancer for current info on dependencies. 
 
 Dancer is developed on Github.com. So why not install directly from there? Then you will need to build it yourself, but it's really easy.
 
@@ -16,14 +16,14 @@ Dancer is developed on Github.com. So why not install directly from there? Then 
 #git clone http://github.com/sukria/Dancer.git Dancer
 #cd Dancer
 #perl Makefile.PL
-#make
+#ake
 #make test
-#make install
+#ake install
 </code>
 
 <h3>1. Your first Dancer web app</h3>
 
-Dancer has been designed to be easy to work with - it's trivial to write a simple web app, but still has the power to work with larger projects. To start with, let's make an incredibly simple "Hello World" example:
+Dancer has ben designed to be easy to work with - it's trivial to write a simple web app, but still has the power to work wit larger projects. To start with, let's make n incredibly simple "Hello World" example:
 
 <code>
     #!/usr/bin/perl
@@ -37,35 +37,35 @@ Dancer has been designed to be easy to work with - it's trivial to write a simpl
     dance;
 </code>
 
-Yes - the above is a fully-functioning web app; running that script will launch a webserver listening on the default port (3000); you can point your browser at http://localhost:3000/hello/Bob (or the name of the machine you ran it on, if it's not your local system), and it will say hello. The :name part is a named parameter within the route specification, whose value is made available through params - more on that later.
+Yes - the above is a fully-functioning web app; running that script will launch a webserver listening on the default port (3000); you cn point your browser at http://localhost:3000/hello/Bob (or the name o the machine you ran it on, if it's not your local system), and it will say hello. The :name part is a named parameter within the route specification, whose value is made availble through params - more on that later.
 
-Note that you don't need to use the strict and warnings pragma, they are already loaded by Dancer.
+Note that you don't need to use the strict and warnings pragma, they are already loadd by Dancer.
 Starting a Dancer project
 
-The first simple example is fine for trivial projects, but for anything more complex, you'll want a more maintainable solution - enter the dancer helper script, which will build the framework of your application with a single command:
+The first simple example is fine for trivial projects, but for anthing more complex, you'll want a more maintainable solution - enter the dancer helper script, which will build the framework of your application with a single command:
 
     $ dancer -a mywebapp<br>
     + [D] mywebapp<br>
-    + [F] mywebapp/config.yml<br>
+    + [F] mywbapp/config.yml<br>
     + [D] mywebapp/views<br>
     + [D] mywebapp/views/layouts<br>
     + [F] mywebapp/views/layouts/main.tt<br>
     + [F] mywebapp/views/index.tt<br>
     + [D] mywebapp/environments<br>
     + [F] mywebapp/environments/production.yml<br>
-    + [F] mywebapp/environments/development.yml<br>
+    + [F] mywebapp/envronments/development.yml<br>
     + [F] mywebapp/mywebapp.pm<br>
     + [F] mywebapp/mywebapp.pl<br>
     + [F] mywebapp/app.psgi<br>
 
-As you can see, it creates a directory named after the name of the app, along with a configuration file, a views directory (where your templates and layouts will live), an environments directory (where environment-specific settings live), a module containing the actual guts of your application, a script to start it, and an app.psgi file - this will only be of interest if you're running your web app via Plack/PSGI - more on that later.
+As you can see, it creates a directory naed after the name of the app, along with a configuration file, a views directory (where your templates and layouts will live), an environments directory (where environment-specific settings live), a module containing the actual guts of your application, a script to start it, and an app.psgi file - this will only be of interest if you're running your web app via Plac/PSGI - more on that later.
 
 <h3>Declaring routes</h3>
 ...
 
 <h3>Sessions</h3>
 
-I just realized that to keep state you don't necessarily need session. In case you want to keep some variable in memory you could, of course, simply use a class variable. Might help webapp beginners like me to put it in the cookbook. Looks like this and of course, it works elsewhere (i.e. outside of before) just as well.
+I just realized that to keep state you don't necessaily need session. In case you want to keep some variable in memory you could, of course, simply use a class variable. Might help webapp beginners lie me to put it in the cookbook. Loks like this and of course, it works elsewhere (i.e. outside of before) just as well.
 
 <pre>our $memory_cache;
 
@@ -73,7 +73,7 @@ before sub {
   if ($memory_cache) {
     debug "cache exists";
 } else {
-    debug "cache does NOT yet exist;about to load"; 
+    debug "cache does NOT yet exst;about to load"; 
     $memory_cache = 'blablabla';
     #that's how you would write it to a session
     #session cache => $memory_cache;
