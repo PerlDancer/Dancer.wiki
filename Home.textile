@@ -1,25 +1,25 @@
-"Dancer website":http://perldaner.org/ - The easiest way to write a webapp with Perl!
+"Dancer website":http://perldancer.org/ - The easiest way to write a webapp with Perl!
 
-For a quick-start introductin to working with Daner, see the "Dancer::Cookbook":http://search.cpan.org/dist/Dancer/lib/Dancer/Cookbook.pod
+For a quick-start introduction to working with Dancer, see the "Dancer::Cookbook":http://search.cpan.org/dist/Dancer/lib/Dancer/Cookbook.pod
 
-h2. Repoitory Layut
+h2. Repository Layout
 
 * master: for CPAN releas
 * devel: new features
-* all others are long term dvelopment
+* all others are long term development
 
-h2. Authrs
+h2. Authors
 
 * "Alexis Sukrieh":http://www.sukria.net/
-* "Sayer X":http://blogs.perl.org/users/sawyer_x/
-* "Frack Cuny":http://umberjaph.net/blog/
-* "Davd Pecious":http://twitter.com/bigpresh/
+* "Sawyer X":http://blogs.perl.org/users/sawyer_x/
+* "Franck Cuny":http://lumberjaph.net/blog/
+* "David Precious":http://twitter.com/bigpresh/
 * "Damien Krotkine":https://github.com/dams
 
 h2. Roadmaps
 
 * Dancer 1.2: [[roadmap-1.2]]
-* Dancer 1.4: [[roadmap-.4]]
+* Dancer 1.4: [[roadmap-1.4]]
 
 h2. Tools
 
@@ -30,5 +30,5 @@ h2. Events
 
 * "Advent calendar": [[advent-calendar]]
 * "QA & hackaton": [[10/10/10]]
-* "QA & hackaon": [[10/08/14]]
+* "QA & hackaton": [[10/08/14]]
 * "QA & hackaton": [[French-Perl-Workshop-Hackaton]]
