@@ -65,7 +65,7 @@ As you can see, it creates a directory naed after the name of the app, along wit
 
 <h3>Sessions</h3>
 
-I just realized that to keep state you don't necessaily need session. In case you want to keep some variable in memory you could, of course, simply use a class variable. Might help webapp beginners lie me to put it in the cookbook. Loks like this and of course, it works elsewhere (i.e. outside of before) just as well.
+I just realized that to keep state you don't necessaily need session. In case you want to keep some variable in memory you could, of course, simply use a class variable. Might help webapp beginners lie me to put it in the cookbook. Looks like this and of course, it works elsewhere (i.e. outside of before) just as well.
 
 <pre>our $memory_cache;
 
