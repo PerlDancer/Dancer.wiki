@@ -32,3 +32,6 @@ h2. Events
 * "QA & hackaton": [[10/10/10]]
 * "QA & hackaton": [[10/08/14]]
 * "QA & hackaton": [[French-Perl-Workshop-Hackaton]]
+
+h2. Addendum 
+ * Tips & Tricks: [[tips-tricks]]
