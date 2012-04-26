@@ -4,7 +4,7 @@ For a quick-start introduction to working with Dancer, see the "Dancer::Cookbook
 
 h2. Repository Layout
 
-* master: for CPAN releas
+* master: for CPAN release
 * devel: new features
 * all others are long term development
 
